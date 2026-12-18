@@ -48,11 +48,11 @@
       <section class="work section" id="work" aria-labelledby="work-title">
         <div class="section-heading">
           <div><p class="eyebrow"><span class="section-number">01 /</span> SELECTED WORK</p><h2 id="work-title">Making quality<br><em>visible.</em></h2></div>
-          <p>A closer look at the kind of problems I enjoy solving through automation.</p>
+          <p>Three automation projects across Playwright, Selenium, and TypeScript. They cover content validation, UI testing, and API testing.</p>
         </div>
         <article class="project-card">
           <div class="project-visual" aria-hidden="true">
-            <div class="visual-header"><span>CONTENT VALIDATION</span><span>01 / 01</span></div>
+            <div class="visual-header"><span>CONTENT VALIDATION</span><span>01 / 03</span></div>
             <div class="comparison">
               <div class="comparison-page"><span class="page-caption">PRODUCTION</span><span class="page-line long"></span><span class="page-line medium"></span><span class="page-block"></span><span class="page-line short"></span><span class="page-line long faint"></span></div>
               <div class="comparison-symbol">↔</div>
@@ -61,7 +61,7 @@
             <div class="visual-footer"><span><i></i> COMPARE THE DETAILS</span><span>WEB AUTOMATION</span></div>
           </div>
           <div class="project-info">
-            <p class="eyebrow">FEATURED PROJECT <span class="slash">/</span> 01</p>
+            <p class="eyebrow">FEATURED PROJECT <span class="slash">/</span> 01 / 03</p>
             <h3>Web content<br>comparison</h3>
             <p>Playwright-based automation that compares production content with new pages, helping teams identify differences before release.</p>
             <ul class="project-points">
@@ -74,6 +74,34 @@
             <p class="project-note">The demo uses fictional pages. The original work is not publicly shared.</p>
           </div>
         </article>
+
+        <div class="project-grid">
+          <article class="mini-card">
+            <p class="eyebrow">PROJECT <span class="slash">/</span> 02 / 03</p>
+            <h3>OrangeHRM<br>UI suite</h3>
+            <p>A Selenium framework for the public OrangeHRM demo, built with page objects and explicit waits.</p>
+            <ul class="project-points">
+              <li>14 read-only UI tests covering login, Admin search, and the main HR modules.</li>
+              <li>Screenshots on failure, a generated HTML report, and a GitHub Actions workflow.</li>
+              <li>Runs on Chrome or Edge with a ready-to-use Maven wrapper.</li>
+            </ul>
+            <div class="tags"><span>Java 17</span><span>Selenium 4</span><span>TestNG</span><span>Maven</span></div>
+            <a class="inline-link" href="https://github.com/sravanth-sk/selenium-orangehrm-tests">View on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="mini-card">
+            <p class="eyebrow">PROJECT <span class="slash">/</span> 03 / 03</p>
+            <h3>Automation Exercise<br>UI and API tests</h3>
+            <p>A Playwright and TypeScript suite that combines browser and API checks for a public e-commerce site.</p>
+            <ul class="project-points">
+              <li>14 tests covering login, product search, cart, brands, and account create, read, and delete.</li>
+              <li>Test accounts are created through the API and removed after each run.</li>
+              <li>Keeps traces, screenshots, and video when a test fails.</li>
+            </ul>
+            <div class="tags"><span>Playwright</span><span>TypeScript</span><span>API testing</span></div>
+            <a class="inline-link" href="https://github.com/sravanth-sk/playwright-automation-exercise">View on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="work-note">Projects 2 and 3 run against public demo sites, so a test can fail if those sites change.</p>
       </section>
 
       <section class="about section" id="about" aria-labelledby="about-title">
