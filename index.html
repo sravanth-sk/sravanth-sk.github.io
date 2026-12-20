@@ -2,123 +2,430 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Shravan is an automation engineer focused on Playwright, TypeScript, and reliable web experiences.">
-  <meta name="theme-color" content="#111a17">
-  <title>Shravan | Automation Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Shravan is an automation engineer who builds Playwright and Selenium tests for web and API work.">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Shravan — Automation Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <noscript><style>.more{display:block !important}.more-btn{display:none}</style></noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Shravan, home"><span class="brand-mark">S.</span><span>SHRAVAN<span class="brand-dot">.</span></span></a>
-      <nav aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-github" href="https://github.com/sravanth-sk">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
-    </header>
 
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> AUTOMATION ENGINEER</p>
-          <h1 id="hero-title">Better releases.<br><em>Built on confidence.</em></h1>
-          <p class="hero-description">Hi, I'm Shravan. I use automation to make web experiences more reliable, one thoughtful test at a time.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
-            <a class="button button-text" href="https://github.com/sravanth-sk">Visit GitHub <span aria-hidden="true">↗</span></a>
+  <header class="top">
+    <a class="logo" href="#top">Shravan</a>
+    <nav aria-label="Main navigation">
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/sravanth-sk">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Automation engineer</p>
+        <h1 id="hero-title"><span>Hi, I'm <em>Shravan</em>.</span><span>Driven by quality,</span><span>powered by automation.</span></h1>
+        <p class="lede">I turn a repeated UI or API check into a Playwright or Selenium script, run it, and report what fails so a team knows what is ready to release.</p>
+        <div class="hero-actions">
+          <a class="button" href="#work">See the work</a>
+          <a class="button button-quiet" href="https://github.com/sravanth-sk">GitHub ↗</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="shravan.jpg" alt="Shravan smiling outdoors, with pink flowers and green leaves behind him" width="800" height="1000">
+      </figure>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <p class="eyebrow">Skills</p>
+        <h2 id="skills-title">What I use on a release.</h2>
+        <p class="hint-line">Hover a card, or tap Details, for a closer look.</p>
+      </div>
+      <ul class="skill-grid">
+        <li class="reveal-card">
+          <div class="skill-top">
+            <span class="idx">01</span>
+            <button type="button" class="more-btn" data-label="Details" aria-expanded="false" aria-controls="skill-ui">Details</button>
           </div>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="art-center"><span>QUALITY</span><strong>is in the<br>details<span>.</span></strong></div>
-          <div class="art-label art-label-top"><span class="mini-dot"></span> THINK. TEST. IMPROVE.</div>
-          <div class="art-label art-label-bottom">BUILT FOR CONFIDENCE <span>✳</span></div>
-        </div>
-      </section>
+          <h3>UI and API automation</h3>
+          <p>Playwright with TypeScript, Selenium WebDriver with Java, Cucumber, and Postman.</p>
+          <div class="more" id="skill-ui">
+            <p>Page objects and waits for the UI. Cucumber when the check is a scenario. Postman when it is an API call.</p>
+          </div>
+        </li>
+        <li class="reveal-card">
+          <div class="skill-top">
+            <span class="idx">02</span>
+            <button type="button" class="more-btn" data-label="Details" aria-expanded="false" aria-controls="skill-agile">Details</button>
+          </div>
+          <h3>Agile testing</h3>
+          <p>Smoke, functional, integration, system, regression, and UAT inside a sprint.</p>
+          <div class="more" id="skill-agile">
+            <p>Cases and test data are ready before the sprint demo. A failure is logged with steps, not only a title.</p>
+          </div>
+        </li>
+        <li class="reveal-card">
+          <div class="skill-top">
+            <span class="idx">03</span>
+            <button type="button" class="more-btn" data-label="Details" aria-expanded="false" aria-controls="skill-move">Details</button>
+          </div>
+          <h3>Migration checks</h3>
+          <p>Automated content validation for 27,000+ URLs on production and stage.</p>
+          <div class="more" id="skill-move">
+            <p>The same pages are compared on production and stage, in bulk, so a moved page is caught before release.</p>
+          </div>
+        </li>
+        <li class="reveal-card">
+          <div class="skill-top">
+            <span class="idx">04</span>
+            <button type="button" class="more-btn" data-label="Details" aria-expanded="false" aria-controls="skill-ai">Details</button>
+          </div>
+          <h3>AI-assisted testing</h3>
+          <p>Agents for SKU data, bulk redirect checks, and Playwright scripts, using Copilot and MCP.</p>
+          <div class="more" id="skill-ai">
+            <p>Copilot and MCP can draft the script or the redirect list. I still read the result before it is trusted.</p>
+          </div>
+        </li>
+      </ul>
+      <ul class="chips" aria-label="Also used">
+        <li>Java</li>
+        <li>TypeScript</li>
+        <li>C#</li>
+        <li>SQL</li>
+        <li>Jenkins</li>
+        <li>Jira</li>
+      </ul>
+    </section>
 
-      <div class="skill-strip" aria-label="Core skills">
-        <span>PLAYWRIGHT</span><span aria-hidden="true">✳</span><span>TYPESCRIPT</span><span aria-hidden="true">✳</span><span>CONTENT VALIDATION</span><span aria-hidden="true">✳</span><span>TEST REPORTING</span>
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <p class="eyebrow">Work</p>
+        <h2 id="work-title">Three projects you can open.</h2>
+        <p>Content comparison, a Selenium UI suite, and Playwright tests for UI and API.</p>
       </div>
 
-      <section class="work section" id="work" aria-labelledby="work-title">
-        <div class="section-heading">
-          <div><p class="eyebrow"><span class="section-number">01 /</span> SELECTED WORK</p><h2 id="work-title">Making quality<br><em>visible.</em></h2></div>
-          <p>Three automation projects across Playwright, Selenium, and TypeScript. They cover content validation, UI testing, and API testing.</p>
-        </div>
-        <article class="project-card">
-          <div class="project-visual" aria-hidden="true">
-            <div class="visual-header"><span>CONTENT VALIDATION</span><span>01 / 03</span></div>
-            <div class="comparison">
-              <div class="comparison-page"><span class="page-caption">PRODUCTION</span><span class="page-line long"></span><span class="page-line medium"></span><span class="page-block"></span><span class="page-line short"></span><span class="page-line long faint"></span></div>
-              <div class="comparison-symbol">↔</div>
-              <div class="comparison-page"><span class="page-caption">NEW PAGE</span><span class="page-line long"></span><span class="page-line medium"></span><span class="page-block alt"></span><span class="page-line short"></span><span class="page-line long faint"></span></div>
-            </div>
-            <div class="visual-footer"><span><i></i> COMPARE THE DETAILS</span><span>WEB AUTOMATION</span></div>
+      <article class="project reveal-card">
+        <div class="project-visual" aria-hidden="true">
+          <div class="visual-top"><span>Content check</span><span>01</span></div>
+          <div class="comparison">
+            <div class="page"><span>Production</span><i class="long"></i><i class="mid"></i><b></b><i class="short"></i></div>
+            <span class="swap">↔</span>
+            <div class="page"><span>New page</span><i class="long"></i><i class="mid"></i><b class="alt"></b><i class="short"></i></div>
           </div>
-          <div class="project-info">
-            <p class="eyebrow">FEATURED PROJECT <span class="slash">/</span> 01 / 03</p>
-            <h3>Web content<br>comparison</h3>
-            <p>Playwright-based automation that compares production content with new pages, helping teams identify differences before release.</p>
-            <ul class="project-points">
-              <li>Compares headings, metadata, calls to action, images, and page blocks.</li>
-              <li>Captures screenshots and generates comparison reports for review.</li>
-              <li>Supports validation across multiple locales.</li>
-            </ul>
-            <div class="tags"><span>Playwright</span><span>TypeScript</span><span>Reporting</span></div>
-            <a class="inline-link" href="https://github.com/sravanth-sk/content-validation-demo">View the demo on GitHub <span aria-hidden="true">↗</span></a>
-            <p class="project-note">The demo uses fictional pages. The original work is not publicly shared.</p>
+          <div class="visual-top"><span>Headings, media, calls to action</span><span>Web</span></div>
+        </div>
+        <div class="project-copy">
+          <p class="eyebrow">01 / Featured</p>
+          <h3>Web content comparison</h3>
+          <p>Playwright automation that compares a live page with a new one, so content differences show up before release.</p>
+          <ul>
+            <li>Checks headings, metadata, calls to action, images, and page blocks.</li>
+            <li>Saves screenshots and a comparison report.</li>
+            <li>Can run the same check across locales.</li>
+          </ul>
+          <div class="tags"><span>Playwright</span><span>TypeScript</span><span>Reporting</span></div>
+          <div class="card-end">
+            <a class="text-link" href="https://github.com/sravanth-sk/content-validation-demo">View the demo ↗</a>
+            <button type="button" class="more-btn" data-label="Details" aria-expanded="false" aria-controls="work-content">Details</button>
+          </div>
+          <p class="note">The demo uses fictional pages. The original work is not public.</p>
+          <div class="more" id="work-content">
+            <p>The report lines up headings, media, and calls to action, and keeps a screenshot of each difference.</p>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="mini reveal-card">
+          <p class="eyebrow">02</p>
+          <h3>OrangeHRM UI suite</h3>
+          <p>A Selenium framework for the public OrangeHRM demo, using page objects and explicit waits.</p>
+          <ul>
+            <li>14 read-only UI tests for login, Admin search, and the main HR modules.</li>
+            <li>Screenshots on failure, an HTML report, and a GitHub Actions workflow.</li>
+            <li>Runs on Chrome or Edge with a Maven wrapper.</li>
+          </ul>
+          <div class="tags"><span>Java 17</span><span>Selenium 4</span><span>TestNG</span><span>Maven</span></div>
+          <div class="card-end">
+            <a class="text-link" href="https://github.com/sravanth-sk/selenium-orangehrm-tests">View on GitHub ↗</a>
+            <button type="button" class="more-btn" data-label="Details" aria-expanded="false" aria-controls="work-hrm">Details</button>
+          </div>
+          <div class="more" id="work-hrm">
+            <p>Read-only on purpose, so the public demo stays intact. A failure still saves a screenshot and an HTML report.</p>
           </div>
         </article>
+        <article class="mini reveal-card">
+          <p class="eyebrow">03</p>
+          <h3>Automation Exercise</h3>
+          <p>A Playwright and TypeScript suite that checks both the browser and the API on a public shop.</p>
+          <ul>
+            <li>14 tests for login, search, cart, brands, and account create, read, and delete.</li>
+            <li>Test accounts are created through the API and removed after the run.</li>
+            <li>Keeps a trace, screenshot, and video when a test fails.</li>
+          </ul>
+          <div class="tags"><span>Playwright</span><span>TypeScript</span><span>API testing</span></div>
+          <div class="card-end">
+            <a class="text-link" href="https://github.com/sravanth-sk/playwright-automation-exercise">View on GitHub ↗</a>
+            <button type="button" class="more-btn" data-label="Details" aria-expanded="false" aria-controls="work-shop">Details</button>
+          </div>
+          <div class="more" id="work-shop">
+            <p>The API creates the account, the browser uses it, and the API deletes it after the run.</p>
+          </div>
+        </article>
+      </div>
+      <p class="note work-note">Projects 2 and 3 use public demo sites, so a test can fail if those sites change.</p>
+    </section>
 
-        <div class="project-grid">
-          <article class="mini-card">
-            <p class="eyebrow">PROJECT <span class="slash">/</span> 02 / 03</p>
-            <h3>OrangeHRM<br>UI suite</h3>
-            <p>A Selenium framework for the public OrangeHRM demo, built with page objects and explicit waits.</p>
-            <ul class="project-points">
-              <li>14 read-only UI tests covering login, Admin search, and the main HR modules.</li>
-              <li>Screenshots on failure, a generated HTML report, and a GitHub Actions workflow.</li>
-              <li>Runs on Chrome or Edge with a ready-to-use Maven wrapper.</li>
-            </ul>
-            <div class="tags"><span>Java 17</span><span>Selenium 4</span><span>TestNG</span><span>Maven</span></div>
-            <a class="inline-link" href="https://github.com/sravanth-sk/selenium-orangehrm-tests">View on GitHub <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="mini-card">
-            <p class="eyebrow">PROJECT <span class="slash">/</span> 03 / 03</p>
-            <h3>Automation Exercise<br>UI and API tests</h3>
-            <p>A Playwright and TypeScript suite that combines browser and API checks for a public e-commerce site.</p>
-            <ul class="project-points">
-              <li>14 tests covering login, product search, cart, brands, and account create, read, and delete.</li>
-              <li>Test accounts are created through the API and removed after each run.</li>
-              <li>Keeps traces, screenshots, and video when a test fails.</li>
-            </ul>
-            <div class="tags"><span>Playwright</span><span>TypeScript</span><span>API testing</span></div>
-            <a class="inline-link" href="https://github.com/sravanth-sk/playwright-automation-exercise">View on GitHub <span aria-hidden="true">↗</span></a>
-          </article>
-        </div>
-        <p class="work-note">Projects 2 and 3 run against public demo sites, so a test can fail if those sites change.</p>
-      </section>
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">How I work.</h2>
+      </div>
+      <div class="about-copy">
+        <p>I design the test cases, prepare the data, and turn repeated checks into scripts a team can run again.</p>
+        <p>When something fails, I log it in Jira with enough detail for the team to act on it.</p>
+      </div>
+    </section>
 
-      <section class="about section" id="about" aria-labelledby="about-title">
-        <div><p class="eyebrow"><span class="section-number">02 /</span> A LITTLE ABOUT ME</p><h2 id="about-title">Curious by nature.<br><em>Quality focused.</em></h2></div>
-        <div class="about-copy"><p>I'm an automation engineer interested in building practical tests that help teams spot issues and deliver with confidence.</p><p>My work includes browser automation, content comparison, and creating clear reports that make results easier to understand.</p><a class="inline-link" href="https://github.com/sravanth-sk">Find me on GitHub <span aria-hidden="true">↗</span></a></div>
-      </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Say hello.</h2>
+      </div>
+      <div class="contact-list">
+        <a href="mailto:sravanthkumar055@gmail.com"><span>Email</span>sravanthkumar055@gmail.com</a>
+        <a href="https://www.linkedin.com/in/sravanth-kumar-kothapalli-53220940a"><span>LinkedIn</span>Sravanth Kumar Kothapalli</a>
+        <a href="https://github.com/sravanth-sk"><span>GitHub</span>@sravanth-sk</a>
+      </div>
+    </section>
+  </main>
 
-      <section class="contact section" id="contact" aria-labelledby="contact-title">
-        <div><p class="eyebrow"><span class="section-number">03 /</span> CONTACT</p><h2 id="contact-title">Let's build<br><em>something reliable.</em></h2></div>
-        <div class="contact-links">
-          <a href="mailto:sravanthkumar055@gmail.com">Email <span>sravanthkumar055@gmail.com ↗</span></a>
-          <a href="https://www.linkedin.com/in/sravanth-kumar-kothapalli-53220940a">LinkedIn <span>Connect with me ↗</span></a>
-          <a href="https://github.com/sravanth-sk">GitHub <span>@sravanth-sk ↗</span></a>
-        </div>
-      </section>
-    </main>
-    <footer><span>SHRAVAN<span class="brand-dot">.</span></span><span>MADE WITH CARE FOR THE DETAILS.</span><a href="#top">BACK TO TOP ↑</a></footer>
-  </div>
+  <footer>
+    <span>Shravan · Automation engineer</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <script>
+    (function () {
+      var img = document.querySelector(".portrait img");
+      if (!img) return;
+
+      function channel(n) {
+        var s = Math.max(0, Math.min(255, Math.round(n))).toString(16);
+        return s.length === 1 ? "0" + s : s;
+      }
+
+      function rgbToHsl(r, g, b) {
+        r /= 255; g /= 255; b /= 255;
+        var max = Math.max(r, g, b), min = Math.min(r, g, b);
+        var h = 0, s = 0, l = (max + min) / 2, d = max - min;
+        if (d) {
+          s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+          if (max === r) h = (g - b) / d + (g < b ? 6 : 0);
+          else if (max === g) h = (b - r) / d + 2;
+          else h = (r - g) / d + 4;
+          h *= 60;
+        }
+        return { h: h, s: s, l: l };
+      }
+
+      function hslToRgb(h, s, l) {
+        h = ((h % 360) + 360) % 360;
+        var c = (1 - Math.abs(2 * l - 1)) * s;
+        var x = c * (1 - Math.abs((h / 60) % 2 - 1));
+        var m = l - c / 2;
+        var r = 0, g = 0, b = 0;
+        if (h < 60) { r = c; g = x; }
+        else if (h < 120) { r = x; g = c; }
+        else if (h < 180) { g = c; b = x; }
+        else if (h < 240) { g = x; b = c; }
+        else if (h < 300) { r = x; b = c; }
+        else { r = c; b = x; }
+        return [Math.round((r + m) * 255), Math.round((g + m) * 255), Math.round((b + m) * 255)];
+      }
+
+      function cssHex(h, s, l) {
+        var rgb = hslToRgb(h, s, l);
+        return "#" + channel(rgb[0]) + channel(rgb[1]) + channel(rgb[2]);
+      }
+
+      function cssRgb(h, s, l, alpha) {
+        var rgb = hslToRgb(h, s, l);
+        return "rgba(" + rgb[0] + ", " + rgb[1] + ", " + rgb[2] + ", " + alpha + ")";
+      }
+
+      function sample(source) {
+        var canvas = document.createElement("canvas");
+        var w = 48, h = 60;
+        canvas.width = w;
+        canvas.height = h;
+        var ctx = canvas.getContext("2d", { willReadFrequently: true });
+        ctx.drawImage(source, 0, 0, w, h);
+        var data = ctx.getImageData(0, 0, w, h).data;
+        var buckets = {};
+        var y, x, i, r, g, b, a, hsl, weight, band, bucket;
+        for (y = 0; y < h; y++) {
+          for (x = 0; x < w; x++) {
+            i = (y * w + x) * 4;
+            r = data[i]; g = data[i + 1]; b = data[i + 2]; a = data[i + 3];
+            if (a < 200) continue;
+            hsl = rgbToHsl(r, g, b);
+            if (hsl.l > 0.86 || hsl.l < 0.08) continue;
+            if (r > 90 && g > 40 && b > 25 && r > g && r > b && (r - Math.min(g, b)) > 18 && Math.abs(r - g) > 12) continue;
+            weight = y > h * 0.5 && x > w * 0.18 && x < w * 0.82 ? 4 : 1;
+            band = hsl.s < 0.1 ? "n" + Math.round(hsl.l * 5) : Math.round(hsl.h / 20) + (hsl.l < 0.4 ? "d" : "m");
+            bucket = buckets[band] || (buckets[band] = { w: 0, r: 0, g: 0, b: 0 });
+            bucket.w += weight;
+            bucket.r += r * weight;
+            bucket.g += g * weight;
+            bucket.b += b * weight;
+          }
+        }
+        var best = null;
+        Object.keys(buckets).forEach(function (key) {
+          if (!best || buckets[key].w > best.w) best = buckets[key];
+        });
+        if (!best || best.w < 20) return null;
+        return rgbToHsl(best.r / best.w, best.g / best.w, best.b / best.w);
+      }
+
+      function paint(hsl) {
+        var h = hsl.h;
+        var s = Math.max(0.18, Math.min(0.55, hsl.s));
+        var l = Math.max(0.3, Math.min(0.4, hsl.l));
+        var root = document.documentElement;
+        root.style.setProperty("--accent", cssHex(h, s, l));
+        root.style.setProperty("--accent-hot", cssHex(h, Math.min(0.48, s + 0.04), Math.min(0.52, l + 0.16)));
+        root.style.setProperty("--accent-deep", cssHex(h, s, Math.max(0.2, l - 0.08)));
+        root.style.setProperty("--paper", cssHex(h, 0.1, 0.975));
+        root.style.setProperty("--soft", cssHex(h, 0.14, 0.93));
+        root.style.setProperty("--line", cssHex(h, 0.1, 0.86));
+        root.style.setProperty("--ink", cssHex(h, 0.2, 0.15));
+        root.style.setProperty("--muted", cssHex(h, 0.08, 0.42));
+        root.style.setProperty("--tint", cssHex(h, 0.12, 0.96));
+        root.style.setProperty("--tint-line", cssHex(h, 0.12, 0.84));
+        root.style.setProperty("--bar", cssHex(h, 0.14, 0.88));
+        root.style.setProperty("--bar-strong", cssHex(h, 0.14, 0.82));
+        root.style.setProperty("--bar-hot", cssHex(h, 0.14, 0.76));
+        root.style.setProperty("--hover-line", cssHex(h, 0.1, 0.82));
+        root.style.setProperty("--header", cssRgb(h, 0.1, 0.975, 0.94));
+        root.style.setProperty("--glow", cssRgb(h, s, l, 0.16));
+        var theme = document.querySelector('meta[name="theme-color"]');
+        if (theme) theme.setAttribute("content", cssHex(h, 0.1, 0.975));
+      }
+
+      function apply(source) {
+        try {
+          var hsl = sample(source);
+          if (hsl) paint(hsl);
+        } catch (error) {}
+      }
+
+      function run() {
+        var src = img.currentSrc || img.src;
+        if (window.fetch && window.createImageBitmap) {
+          fetch(src, { cache: "reload" }).then(function (res) {
+            if (!res.ok) throw new Error("image");
+            return res.blob();
+          }).then(createImageBitmap).then(function (bitmap) {
+            apply(bitmap);
+            if (bitmap.close) bitmap.close();
+          }).catch(function () { apply(img); });
+          return;
+        }
+        apply(img);
+      }
+
+      function show(name) {
+        var next = name + "?v=" + Date.now();
+        if ((img.currentSrc || img.src).indexOf(name) !== -1 && img.complete && img.naturalWidth && img.src.indexOf("?v=") !== -1) {
+          run();
+          return;
+        }
+        img.addEventListener("load", run, { once: true });
+        img.src = next;
+      }
+
+      function pickPhoto() {
+        var names = ["shravan.png", "shravan.jpg", "shravan.jpeg", "shravan.webp"];
+        var found = {};
+        var done = false;
+        function settle() {
+          var i;
+          if (done) return;
+          for (i = 0; i < names.length; i++) {
+            if (found[names[i]] === true) {
+              done = true;
+              show(names[i]);
+              return;
+            }
+            if (found[names[i]] === undefined) return;
+          }
+          done = true;
+          show("shravan.jpg");
+        }
+        names.forEach(function (name) {
+          var probe = new Image();
+          probe.onload = function () { found[name] = true; settle(); };
+          probe.onerror = function () { found[name] = false; settle(); };
+          probe.src = name;
+        });
+      }
+
+      pickPhoto();
+    })();
+  </script>
+  <script>
+    (function () {
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      var cards = document.querySelectorAll(".reveal-card");
+
+      function paint(card) {
+        var btn = card.querySelector(".more-btn");
+        if (!btn) return;
+        var pinned = card.getAttribute("data-pinned") === "true";
+        var open = pinned || card.classList.contains("is-hover");
+        card.classList.toggle("is-open", open);
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.textContent = pinned ? "Hide" : (btn.getAttribute("data-label") || "Details");
+      }
+
+      cards.forEach(function (card) {
+        var btn = card.querySelector(".more-btn");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var pinned = card.getAttribute("data-pinned") === "true";
+          card.setAttribute("data-pinned", pinned ? "false" : "true");
+          if (pinned) card.classList.remove("is-hover");
+          paint(card);
+        });
+        if (fine) {
+          card.addEventListener("mouseenter", function () {
+            card.classList.add("is-hover");
+            paint(card);
+          });
+          card.addEventListener("mouseleave", function () {
+            card.classList.remove("is-hover");
+            paint(card);
+          });
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key !== "Escape") return;
+        cards.forEach(function (card) {
+          card.setAttribute("data-pinned", "false");
+          card.classList.remove("is-hover");
+          paint(card);
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
